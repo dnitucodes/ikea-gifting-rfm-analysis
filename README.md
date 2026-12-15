@@ -78,7 +78,7 @@ images/      dashboard screenshots
 ```
 
 ## Dashboard
-![Home](images/home.png)
+![Home](images/HOME.png)
 ![Business Overview](images/overview.png)
 ![RFM Analysis](images/rfm.png)
 
